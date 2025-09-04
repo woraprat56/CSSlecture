@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      ul{
+        display: flex;
+        flex-direction: row;
+        list-style: none;
+        padding: 0px;
+        justify-content: center;
+        gap: 10px;
+        background-color: #7FFF00;
+        padding: 10px;
+        margin: 0px;
+      }
+      a{
+        color: white;
+        text-decoration: none;
+      }
+      a:hover{
+        color: #00F5FF;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- CSS: Flex ค่าจะจัดเรียงแนวนอน-->
+    <div style="border: 2px solid #00F5FF;
+                height: 200px;
+                display: flex;
+                justify-content: center;
+                /* start, center, end, space-around, space-between*/
+                /* flex-direction: column; */
+                ">
+      <div style="border: 2px solid #CD00CD;">AAAA</div>
+      <div style="border: 2px solid #FF82AB;">BBBB</div>
+      <div style="border: 2px solid #FF4500;">CCCC</div>
+      <div style="border: 2px solid #7FFF00;">DDDD</div>
+    </div>
+    <ul>
+      <li><a href="a">HOME</a></li>
+      <li><a href="a">About</a></li>
+      <li><a href="a">Content</a></li>
+      <li><a href="a">Login</a></li>
+      <li><a href="a">Register</a></li>
+    </ul>
+  </body>
+</html>
