@@ -1,11 +1,55 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Document</title>
-</head>
-<body>
-  
-</body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      /* การจัด Leyout แบบ Flex คือการจัดเรียง Element ในแนวนอนหรือแนวตั้ง */
+      #container1 {
+        display: flex;
+        flex-direction: row; /* row | row-reverse | column | column-reverse */
+        /* gap: 20px; ระยะห่างระหว่าง item */
+        justify-content: space-around;
+      }
+      #item-22 {
+        font-size: 30px;
+      }
+      #container2 {
+        display: flex;
+        /* gap: 10px; */
+        justify-content: space-evenly; /* จัดกึ่งกลางแนวนอน เล่นได้, space-arownd, space-betwen, space-evenly, start, center, end*/
+        align-items: center; /* จัดกึ่งกลางแนวตั้ง เล่นได้, start, center, end, stretch */
+      }
+    </style>
+  </head>
+  <body>
+    <!-- CSS: Flex Layout -->
+    <div id="container1">
+      <div id="item-1">AAAA</div>
+      <div id="item-2">BBBB</div>
+      <div id="item-3">CCCC</div>
+      <div id="item-4">DDDD</div>
+    </div>
+    <hr />
+    <div id="container2">
+      <div id="item-11">AAAA</div>
+      <div id="item-22">BBBB</div>
+      <div id="item-33">CCCC</div>
+      <div id="item-44">DDDD</div>
+    </div>
+    <hr />
+    <div id="container3">
+      <div id="item-111">AAAA</div>
+      <div id="item-222">BBBB</div>
+      <div id="item-333">CCCC</div>
+      <div id="item-444">DDDD</div>
+      <div id="item-555">EEEE</div>
+      <div id="item-666">FFFF</div>
+      <div id="item-777">GGGG</div>
+      <div id="item-888">HHHH</div>
+      <div id="item-999">IIII</div>
+      <div id="item-101010">JJJJ</div>
+    </div>
+  </body>
 </html>
